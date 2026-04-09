@@ -1,0 +1,85 @@
+/**
+ * SQ User Blocker – Admin styles
+ *
+ * @author Sławomir Zieliński
+ */
+
+/* ---------------------------------------------------------------
+   Form wrapper
+   --------------------------------------------------------------- */
+.squb-form-wrap {
+    background: #fff;
+    padding: 15px 20px 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+}
+
+.squb-form-wrap h2 {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.squb-form-wrap .form-table th {
+    width: 160px;
+    padding-left: 0;
+}
+
+/* ---------------------------------------------------------------
+   Blocks table
+   --------------------------------------------------------------- */
+.squb-blocks-list {
+    margin-top: 30px;
+}
+
+.squb-blocks-list .column-user    { width: 14%; }
+.squb-blocks-list .column-email   { width: 18%; }
+.squb-blocks-list .column-message { width: 22%; }
+.squb-blocks-list .column-from    { width: 10%; }
+.squb-blocks-list .column-until   { width: 10%; }
+.squb-blocks-list .column-status  { width: 10%; }
+.squb-blocks-list .column-actions { width: 16%; }
+
+/* ---------------------------------------------------------------
+   Status badges
+   --------------------------------------------------------------- */
+.squb-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.squb-status--active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.squb-status--inactive {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.squb-status--expired {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.squb-status--scheduled {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* ---------------------------------------------------------------
+   Delete link
+   --------------------------------------------------------------- */
+.squb-delete-link {
+    color: #b32d2e;
+}
+
+.squb-delete-link:hover {
+    color: #8b1a1b;
+}
